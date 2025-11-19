@@ -53,22 +53,22 @@ lib/
 
 1. **Clone the project**
 
-```bash
-git clone <your-repo-url>
-cd todo_app
-```
+    ```bash
+    git clone https://github.com/Ariful-Islam-Shakil/todo-flutter.git
+    cd todo-flutter
+    ```
 
 2. **Install dependencies**
 
-```bash
-flutter pub get
-```
+    ```bash
+    flutter pub get
+    ```
 
 3. **Run the project on an emulator or device**
 
-```bash
-flutter run
-```
+    ```bash
+    flutter run
+    ```
 
 * Use **hot reload** to see changes instantly.
 
@@ -78,15 +78,15 @@ flutter run
 
 1. **Build release APK**
 
-```bash
-flutter build apk --release
-```
+    ```bash
+    flutter build apk --release
+    ```
 
 2. **APK Location**
 
-```
-build/app/outputs/flutter-apk/app-release.apk
-```
+    ```
+    build/app/outputs/flutter-apk/app-release.apk
+    ```
 
 ---
 
@@ -131,7 +131,3 @@ Optional: disable **Install unknown apps** after installing for security.
 * Compatible with any Android device running Android 8.0+
 
 ---
-
-I can also **enhance this README with screenshots of the app UI**, so anyone opening the project will immediately see what it looks like.
-
-Do you want me to do that next?
